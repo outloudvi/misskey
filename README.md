@@ -1,5 +1,7 @@
 ## Sharkey/Misskey Feature Forks
 
+* [patches/0001-node-26.15.1.patch](patches/0001-node-26.15.1.patch): Update Node.js to 26.15.1 / 24.24.0 ([misskey#18330](https://github.com/misskey-dev/misskey/pull/18330)).
+
 ## Previous Misskey Feature Forks
 
 * ~~[patches/0001-node-26.12.1.patch](patches/0001-node-26.12.1.patch): Update to Node.js 26.12.1 to address [security issues](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases).~~

@@ -1,0 +1,62 @@
+diff --git a/.github/min.node-version b/.github/min.node-version
+index 229b3ce85a6..2d13ceba3e9 100644
+--- a/.github/min.node-version
++++ b/.github/min.node-version
+@@ -1 +1 @@
+-24.22.3
++24.24.0
+diff --git a/.node-version b/.node-version
+index a2e8115a72f..ec058773bf2 100644
+--- a/.node-version
++++ b/.node-version
+@@ -1 +1 @@
+-26.13.1
++26.15.1
+diff --git a/Dockerfile b/Dockerfile
+index 238205b6215..d43f6e67ff5 100644
+--- a/Dockerfile
++++ b/Dockerfile
+@@ -1,6 +1,6 @@
+ # syntax = docker/dockerfile:1.27
+ 
+-ARG NODE_VERSION=26.13.1-trixie
++ARG NODE_VERSION=26.15.1-trixie
+ 
+ # build assets & compile TypeScript
+ 
+diff --git a/packages/backend/package.json b/packages/backend/package.json
+index ce39cf53a7f..50524456597 100644
+--- a/packages/backend/package.json
++++ b/packages/backend/package.json
+@@ -4,7 +4,7 @@
+ 	"private": true,
+ 	"type": "module",
+ 	"engines": {
+-		"node": "^24.22.3 || ^26.13.1"
++		"node": "^24.24.0 || ^26.15.1"
+ 	},
+ 	"scripts": {
+ 		"start": "node ./built/entry.js",
+diff --git a/packages/backend/test-federation/README.md b/packages/backend/test-federation/README.md
+index 5b280a97e06..cad933d5bdf 100644
+--- a/packages/backend/test-federation/README.md
++++ b/packages/backend/test-federation/README.md
+@@ -10,15 +10,15 @@ cd packages/backend/test-federation
+ First, you need to start servers by executing following commands:
+ ```sh
+ bash ./setup.sh
+-NODE_VERSION=26.13.1 docker compose up --scale tester=0
++NODE_VERSION=26.15.1 docker compose up --scale tester=0
+ ```
+ 
+ Then you can run all tests by a following command:
+ ```sh
+-NODE_VERSION=26.13.1 docker compose run --no-deps --rm tester
++NODE_VERSION=26.15.1 docker compose run --no-deps --rm tester
+ ```
+ 
+ For testing a specific file, run a following command:
+ ```sh
+-NODE_VERSION=26.13.1 docker compose run --no-deps --rm tester -- pnpm -F backend test:fed packages/backend/test-federation/test/user.test.ts
++NODE_VERSION=26.15.1 docker compose run --no-deps --rm tester -- pnpm -F backend test:fed packages/backend/test-federation/test/user.test.ts
+ ```
